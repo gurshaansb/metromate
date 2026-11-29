@@ -1,0 +1,120 @@
+/* ===== MetroMate theme =====
+   Palette: warm sand background, white surfaces, ink text, deep teal accent.
+   Line colours (Red / Green / Bus) are kept only for the network itself.
+   Fonts: Inter (UI text), Manrope (headings + wordmark), bundled in /fonts. */
+.root {
+    -fx-font-family: "Inter";
+    -fx-font-size: 13px;
+    -fx-background-color: #F5F3EF;
+    -fx-text-fill: #16181D;
+    -fx-accent: #0F766E;
+    -fx-focus-color: #0F766E;
+    -fx-faint-focus-color: transparent;
+}
+.label { -fx-text-fill: #16181D; }
+
+/* header */
+.header { -fx-background-color: white; -fx-border-color: transparent transparent #E6E2DA transparent; -fx-padding: 14 24; }
+.brand { -fx-font-family: "Manrope ExtraBold"; -fx-font-size: 24px; -fx-text-fill: #16181D; }
+.brand-accent { -fx-font-family: "Manrope ExtraBold"; -fx-font-size: 24px; -fx-text-fill: #0F766E; }
+.tagline { -fx-text-fill: #6B7280; -fx-font-size: 12px; }
+.header-chip { -fx-background-color: #F1EEE8; -fx-background-radius: 999; -fx-padding: 5 12; -fx-text-fill: #4B5160;
+               -fx-font-family: "Inter Medium"; -fx-font-size: 11.5px; }
+
+/* tabs */
+.tab-pane .tab-header-area { -fx-padding: 0 16; }
+.tab-pane .tab-header-area .tab-header-background { -fx-background-color: white; -fx-border-color: transparent transparent #E6E2DA transparent; }
+.tab-pane .tab { -fx-background-color: transparent; -fx-padding: 10 18; -fx-background-insets: 0; }
+.tab-pane .tab:selected { -fx-border-color: transparent transparent #0F766E transparent; -fx-border-width: 0 0 2.5 0; }
+.tab-pane .tab .tab-label { -fx-text-fill: #6B7280; -fx-font-family: "Inter SemiBold"; -fx-font-size: 13px; }
+.tab-pane .tab:selected .tab-label { -fx-text-fill: #16181D; }
+.tab-pane .tab:selected .focus-indicator { -fx-border-color: transparent; }
+.tab-pane > .tab-content-area { -fx-background-color: #F5F3EF; }
+
+/* text */
+.title { -fx-font-family: "Manrope"; -fx-font-weight: bold; -fx-font-size: 22px; -fx-text-fill: #16181D; }
+.subtitle { -fx-font-family: "Manrope"; -fx-font-weight: bold; -fx-font-size: 15px; -fx-text-fill: #16181D; }
+.field-label { -fx-text-fill: #6B7280; -fx-font-family: "Inter SemiBold"; -fx-font-size: 10.5px; }
+.muted { -fx-text-fill: #6B7280; }
+.stat-value { -fx-font-family: "Inter SemiBold"; -fx-text-fill: #16181D; }
+
+/* inputs */
+.text-field, .combo-box, .combo-box-base {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #DDD8CF;
+    -fx-border-radius: 10;
+    -fx-pref-height: 36;
+}
+.combo-box .text-field, .combo-box-base .text-field { -fx-border-color: transparent; -fx-background-color: transparent; -fx-pref-height: 30; }
+.combo-box:focused, .text-field:focused, .combo-box-base:focused { -fx-border-color: #0F766E; }
+.combo-box .arrow-button { -fx-background-color: transparent; }
+.combo-box .arrow { -fx-background-color: #6B7280; }
+.combo-box-popup .list-view { -fx-background-color: white; -fx-background-radius: 10; -fx-border-color: #E6E2DA; -fx-border-radius: 10; }
+.combo-box-popup .list-cell:filled:hover, .combo-box-popup .list-cell:filled:selected { -fx-background-color: #E6F3F1; -fx-text-fill: #16181D; }
+.radio-button { -fx-text-fill: #16181D; }
+.radio-button .radio { -fx-background-color: white; -fx-border-color: #C9C3B8; -fx-border-radius: 999; -fx-background-radius: 999; }
+.radio-button:selected .radio { -fx-border-color: #0F766E; }
+.radio-button:selected .dot { -fx-background-color: #0F766E; }
+.progress-indicator { -fx-progress-color: #0F766E; }
+
+/* buttons */
+.button { -fx-background-color: #F1EEE8; -fx-background-radius: 10; -fx-text-fill: #16181D; -fx-padding: 9 15;
+          -fx-cursor: hand; -fx-font-family: "Inter Medium"; }
+.button:hover { -fx-background-color: #E8E3DA; }
+.button:disabled { -fx-opacity: 0.45; }
+.button.primary { -fx-background-color: #0F766E; -fx-text-fill: white; -fx-font-family: "Inter SemiBold"; }
+.button.primary:hover { -fx-background-color: #0B5F58; }
+.button.ghost { -fx-background-color: transparent; -fx-text-fill: #0F766E; -fx-padding: 4 8; -fx-font-family: "Inter SemiBold"; }
+.button.ghost:hover { -fx-background-color: #E6F3F1; }
+
+/* planner side panel */
+.side-panel { -fx-background-color: white; -fx-border-color: transparent #E6E2DA transparent transparent; }
+.results { -fx-background-color: transparent; -fx-background: white; -fx-padding: 0; }
+.results > .viewport { -fx-background-color: white; }
+.separator .line { -fx-border-color: #EEEAE3; }
+.route-header { -fx-font-family: "Manrope"; -fx-font-weight: bold; -fx-font-size: 16px; -fx-text-fill: #16181D; }
+.leg-card { -fx-background-color: #FAF8F5; -fx-background-radius: 12; -fx-padding: 12 14; -fx-border-color: #EEEAE3; -fx-border-radius: 12; }
+.line-pill { -fx-background-radius: 999; -fx-padding: 2 10; -fx-text-fill: white; -fx-font-size: 11px; -fx-font-family: "Inter SemiBold"; }
+.direction { -fx-text-fill: #16181D; -fx-font-family: "Inter SemiBold"; }
+.transfer { -fx-background-color: #FFF5E5; -fx-background-radius: 10; -fx-text-fill: #94590A; -fx-font-family: "Inter SemiBold"; -fx-padding: 7 12; }
+.tile { -fx-background-color: #FAF8F5; -fx-background-radius: 12; -fx-border-color: #EEEAE3; -fx-border-radius: 12; -fx-padding: 10 14; }
+.tile-value { -fx-font-family: "Manrope"; -fx-font-weight: bold; -fx-font-size: 20px; -fx-text-fill: #16181D; }
+.tile-label { -fx-font-size: 10.5px; -fx-text-fill: #6B7280; -fx-font-family: "Inter SemiBold"; }
+.tile.fare { -fx-background-color: #E6F3F1; -fx-border-color: #BFE0DB; }
+.tile.fare .tile-value { -fx-text-fill: #0B5F58; }
+.empty-state { -fx-background-color: #FAF8F5; -fx-background-radius: 12; -fx-padding: 16; -fx-border-color: #DDD8CF; -fx-border-style: segments(5, 4); -fx-border-radius: 12; }
+
+/* scroll bars */
+.scroll-bar { -fx-background-color: transparent; }
+.scroll-bar .thumb { -fx-background-color: #D9D3C8; -fx-background-radius: 999; }
+.scroll-bar .increment-button, .scroll-bar .decrement-button { -fx-padding: 0; -fx-background-color: transparent; }
+.scroll-bar .increment-arrow, .scroll-bar .decrement-arrow { -fx-shape: " "; -fx-padding: 0; }
+
+/* panels & tables */
+.panel { -fx-background-color: white; -fx-background-radius: 14; -fx-border-color: #E6E2DA; -fx-border-radius: 14; -fx-padding: 18; }
+.table-view { -fx-background-color: white; -fx-background-radius: 14; -fx-border-color: #E6E2DA; -fx-border-radius: 14; -fx-padding: 6; }
+.table-view .column-header-background { -fx-background-color: white; -fx-background-radius: 14 14 0 0; }
+.table-view .column-header, .table-view .filler { -fx-background-color: white; -fx-border-color: transparent transparent #EEEAE3 transparent; -fx-padding: 8 4; }
+.table-view .column-header .label { -fx-text-fill: #6B7280; -fx-font-family: "Inter SemiBold"; -fx-font-size: 11.5px; -fx-alignment: center-left; }
+.table-row-cell { -fx-cell-size: 38; -fx-background-color: white; -fx-border-color: transparent transparent #F3F0EA transparent; }
+.table-row-cell:selected { -fx-background-color: #E6F3F1; }
+.table-row-cell:selected .table-cell { -fx-text-fill: #16181D; }
+.table-cell { -fx-border-color: transparent; -fx-padding: 0 8; -fx-text-fill: #16181D; }
+
+/* nol card visuals */
+.nol-card { -fx-background-radius: 18; -fx-padding: 16 18; -fx-cursor: hand;
+            -fx-effect: dropshadow(gaussian, rgba(22,24,29,0.16), 16, 0, 0, 5); }
+.nol-card.selected { -fx-border-color: #0F766E; -fx-border-width: 3; -fx-border-radius: 18; }
+.nol-silver  { -fx-background-color: linear-gradient(to bottom right, #F4F5F7, #A9B1BD); }
+.nol-gold    { -fx-background-color: linear-gradient(to bottom right, #F7E7B0, #C49A3A); }
+.nol-student { -fx-background-color: linear-gradient(to bottom right, #5B8DEF, #23409F); }
+.nol-card .nol-brand { -fx-font-family: "Manrope ExtraBold"; -fx-font-size: 17px; -fx-text-fill: #16181D; }
+.nol-card .nol-type { -fx-font-size: 10.5px; -fx-font-family: "Inter SemiBold"; -fx-text-fill: #3F4451; }
+.nol-card .nol-balance { -fx-font-family: "Manrope"; -fx-font-weight: bold; -fx-font-size: 23px; -fx-text-fill: #16181D; }
+.nol-card .nol-meta { -fx-font-size: 11px; -fx-text-fill: #3F4451; }
+.nol-student .nol-brand, .nol-student .nol-balance { -fx-text-fill: white; }
+.nol-student .nol-type, .nol-student .nol-meta { -fx-text-fill: #DCE6FF; }
+.nol-chip { -fx-background-color: linear-gradient(to bottom right, #F3DC92, #C9A23D); -fx-background-radius: 6; -fx-min-width: 36; -fx-min-height: 26; -fx-max-width: 36; -fx-max-height: 26; }
+
+.map-view { -fx-background-color: #F4F2ED; }

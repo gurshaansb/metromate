@@ -1,0 +1,5 @@
+# AED single-journey fares by zones crossed (RTA, 2026). daily_cap blank = no cap modelled
+card_type,one_zone,two_zones,three_plus_zones,daily_cap
+SILVER,3.00,5.00,7.50,14.00
+GOLD,6.00,10.00,15.00,
+BLUE,3.00,5.00,7.50,

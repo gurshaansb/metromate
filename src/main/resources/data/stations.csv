@@ -1,0 +1,58 @@
+# id,name,aliases(;-separated),lat,lng,zone,type
+# Coordinates approximate (for map drawing). Zones per RTA zone list.
+id,name,aliases,lat,lng,zone,type
+R11,Centrepoint,Rashidiya;Al Rashidiya,25.23,55.391,5,METRO
+R12,Emirates,,25.2414,55.3655,5,METRO
+R13,Airport Terminal 3,T3;DXB T3,25.248,55.3524,5,METRO
+R14,Airport Terminal 1,T1;DXB T1,25.2486,55.3456,5,METRO
+R15,Al Garhoud,GGICO,25.249,55.3393,5,METRO
+R16,Deira City Centre,City Centre;City Centre Deira,25.2541,55.33,5,METRO
+R17,Al Rigga,Rigga,25.2638,55.3237,5,METRO
+R18,Union,G20,25.2662,55.3141,5,METRO
+R19,BurJuman,Bur Juman;G26,25.2546,55.3043,6,METRO
+R20,ADCB,Al Karama,25.2445,55.2985,6,METRO
+R21,Max,Max Fashion;Al Jafiliya;Al Jaffliya,25.2337,55.292,6,METRO
+R22,World Trade Centre,WTC;World Trade Center,25.225,55.285,6,METRO
+R23,Emirates Towers,,25.2177,55.2797,6,METRO
+R24,Financial Centre,DIFC,25.2112,55.2755,6,METRO
+R25,Burj Khalifa/Dubai Mall,Burj Khalifa;Dubai Mall,25.2013,55.2696,6,METRO
+R26,Business Bay,,25.1915,55.26,6,METRO
+R29,Garmin,Onpassive;Al Safa;Noor Bank,25.156,55.2287,2,METRO
+R31,Equiti,Umm Al Sheif;First Abu Dhabi Bank;FAB;First Gulf Bank,25.1267,55.2079,2,METRO
+R32,Mall of the Emirates,MOE,25.1213,55.2003,2,METRO
+R33,InsuranceMarket.ae,Insurance Market;InsuranceMarket;Mashreq,25.1144,55.1904,2,METRO
+R34,Dubai Internet City,DIC;Internet City,25.1022,55.1734,2,METRO
+R35,Al Fardan Exchange,Al Khail;Nakheel,25.0886,55.158,2,METRO
+R36,Sobha Realty,Dubai Marina;DAMAC;Marina,25.0806,55.1475,2,METRO
+R37,DMCC,JLT;Jumeirah Lakes Towers,25.07,55.1386,2,METRO
+R38,National Paints,Jebel Ali;Jabal Ali;Nakheel Harbour,25.0567,55.1279,2,METRO
+R39,Ibn Battuta,,25.045,55.118,2,METRO
+R40,Energy,DUBAL,25.0263,55.1015,2,METRO
+R41,Danube,Jebel Ali Industrial,25.0013,55.0957,1,METRO
+R42,Life Pharmacy,UAE Exchange,24.9776,55.091,1,METRO
+R70,The Gardens,,25.0434,55.1343,2,METRO
+R71,Discovery Gardens,,25.0352,55.1453,2,METRO
+R72,Al Furjan,,25.0294,55.1528,2,METRO
+R73,Jumeirah Golf Estates,JGE,25.0168,55.161,3,METRO
+R74,Dubai Investment Park,DIP,24.9867,55.158,1,METRO
+R76,Expo 2020,Expo;Expo City,24.9633,55.145,1,METRO
+G11,Etisalat by e&,Etisalat;e&,25.287,55.401,5,METRO
+G12,Al Qusais,Qusais,25.275,55.388,5,METRO
+G13,Dubai Airport Free Zone,DAFZ,25.2659,55.377,5,METRO
+G14,Al Nahda,Nahda,25.273,55.3684,5,METRO
+G15,Stadium,,25.278,55.3618,5,METRO
+G16,Al Qiyadah,,25.2779,55.351,5,METRO
+G17,Abu Hail,,25.2754,55.3466,5,METRO
+G18,Abu Baker Al Siddique,,25.271,55.333,5,METRO
+G19,Salah Al Din,,25.27,55.32,5,METRO
+G21,Baniyas Square,Baniyas,25.2696,55.3087,5,METRO
+G22,Gold Souq,Palm Deira,25.2722,55.3034,5,METRO
+G23,Al Ras,,25.2683,55.295,5,METRO
+G24,Al Ghubaiba,Al Gubaiba,25.2645,55.2895,6,METRO
+G25,Sharaf DG,Al Fahidi,25.2585,55.2978,6,METRO
+G27,Oud Metha,,25.244,55.3165,6,METRO
+G28,Dubai Healthcare City,DHCC,25.23,55.323,6,METRO
+G29,Al Jadaf,Jadaf,25.225,55.332,6,METRO
+G30,Creek,,25.22,55.343,6,METRO
+B01,Dubai Academic City,Academic City;DIAC;BITS Pilani Dubai;BPDC,25.125,55.417,5,BUS
+B02,Dubai Silicon Oasis,Silicon Oasis;DSO,25.12,55.38,5,BUS
