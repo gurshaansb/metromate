@@ -37,7 +37,9 @@ public class ConsoleApp {
     }
 
     private void quickRoute(String from, String to) {
-        Card card = service.getCards().get(0);
+        Card card = service.getCards().stream()
+                .filter(c -> c.getType() == CardType.SILVER).findFirst()
+                .orElse(service.getCards().get(0));
         try {
             for (Journey j : service.compareModes(from, to, card)) {
                 System.out.println("\n== " + j.getMode() + " ==");

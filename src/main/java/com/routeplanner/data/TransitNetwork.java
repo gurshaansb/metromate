@@ -2,6 +2,7 @@ package com.routeplanner.data;
 
 import com.routeplanner.exceptions.DataLoadException;
 import com.routeplanner.exceptions.StationNotFoundException;
+import com.routeplanner.graph.Routable;
 import com.routeplanner.graph.RouteFinder;
 import com.routeplanner.graph.TransitGraph;
 import com.routeplanner.model.BusStop;
@@ -30,7 +31,7 @@ public class TransitNetwork {
     private final Map<String, List<String>> lineStops = new LinkedHashMap<>();
     private final TransitGraph graph = new TransitGraph();
     private final FareTable fareTable = new FareTable();
-    private RouteFinder routeFinder;
+    private Routable routeFinder;   // any Routable strategy; Dijkstra (RouteFinder) by default
 
     public static TransitNetwork load(CsvLoader loader) throws DataLoadException {
         TransitNetwork n = new TransitNetwork();
@@ -122,6 +123,6 @@ public class TransitNetwork {
     public Map<String, Line> getLines() { return lines; }
     public List<Connection> getConnections() { return connections; }
     public FareTable getFareTable() { return fareTable; }
-    public RouteFinder getRouteFinder() { return routeFinder; }
+    public Routable getRouteFinder() { return routeFinder; }
     public TransitGraph getGraph() { return graph; }
 }

@@ -8,7 +8,4 @@ public class MetroStation extends Station {
     }
 
     @Override public String getTypeLabel() { return "Metro"; }
-
-    /** Elevated/underground platforms take longer to reach than a kerbside bus stop. */
-    @Override public int getAccessMinutes() { return isInterchange() ? 4 : 2; }
 }

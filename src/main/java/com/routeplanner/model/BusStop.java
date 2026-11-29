@@ -8,5 +8,4 @@ public class BusStop extends Station {
     }
 
     @Override public String getTypeLabel() { return "Bus"; }
-    @Override public int getAccessMinutes() { return 1; }
 }

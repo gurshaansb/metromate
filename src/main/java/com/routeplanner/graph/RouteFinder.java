@@ -73,7 +73,8 @@ public class RouteFinder implements Routable {
         Node reached = null;
         while (!pq.isEmpty()) {
             QueueEntry cur = pq.poll();
-            if (cur.cost() > dist.getOrDefault(cur.node(), Integer.MAX_VALUE)) continue; // stale entry
+            // Skip stale queue entries (a shorter path to this node was already found).
+            if (cur.cost() > dist.getOrDefault(cur.node(), Integer.MAX_VALUE)) continue;
             if (targets.contains(cur.node())) { reached = cur.node(); break; }
 
             for (Edge e : graph.edgesFrom(cur.node())) {

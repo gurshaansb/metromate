@@ -98,8 +98,8 @@ public class DatabaseManager implements AutoCloseable {
     }
 
     public synchronized void insertTrip(TripRecord t) throws DataLoadException {
-        String sql = "INSERT INTO trips(card_id, from_station, to_station, minutes, transfers, zones, fare, travelled_at) "
-                + "VALUES(?,?,?,?,?,?,?,?)";
+        String sql = "INSERT INTO trips(card_id, from_station, to_station, minutes, "
+                + "transfers, zones, fare, travelled_at) VALUES(?,?,?,?,?,?,?,?)";
         try (PreparedStatement ps = conn.prepareStatement(sql)) {
             ps.setString(1, t.cardId());
             ps.setString(2, t.fromStation());

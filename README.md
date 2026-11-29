@@ -36,7 +36,7 @@ If you run a main class directly, use `com.routeplanner.ui.Launcher`, not `MainA
   change at National Paints between the Expo 2020 and Life Pharmacy branches
 - Each leg says which way to ride (\"towards Expo 2020 or Life Pharmacy\")
 - Fare by **zones touched** × **card type** (Silver / Gold / Student-Blue at 50 % off)
-- **Silver daily cap** (AED 14): later trips that day are charged only up to the cap
+- **Daily cap** (AED 14, Silver and Blue/Student cards, as reported by Dubizzle 2026; RTA does not publish one): later trips that day are charged only up to the cap
 - Old station names still work (`GGICO`, `UAE Exchange`, `Al Khail`, `Rashidiya`, ...)
 - Interactive **map** drawn from real lat/long: auto-zooms to the route, scroll to zoom,
   drag to pan, left-click a station = From, right-click = To
@@ -49,14 +49,14 @@ If you run a main class directly, use `com.routeplanner.ui.Launcher`, not `MainA
 | Concept | Where |
 |---|---|
 | Abstract class + inheritance | `Station` → `MetroStation`, `BusStop`; `Card` → `SilverCard`, `GoldCard`, `StudentCard` |
-| Polymorphism (overriding) | `Card.calculateFare()`; `StudentCard` overrides it to apply the 50 % discount; `Station.getTypeLabel()/getAccessMinutes()` |
+| Polymorphism (overriding) | `Card.calculateFare()`; `StudentCard` overrides it to apply the 50 % discount; `Station.getTypeLabel()` |
 | Interfaces | `Routable` (route strategy), `FareCalculable`, `Exportable` (with a **default method** `exportTo`) |
 | Custom exceptions (hierarchy) | `TransitException` ← `StationNotFoundException`, `NoRouteException`, `InsufficientBalanceException`, `InvalidAmountException`, `DataLoadException` |
 | File handling | `CsvLoader` reads 4 CSV files; `Exportable.exportTo` writes trip summaries |
-| Database (JDBC) | `DatabaseManager`: SQLite, `PreparedStatement`, upsert, aggregate query for the daily cap |
+| Database (JDBC) | `DatabaseManager`: SQLite, `PreparedStatement` for every statement that takes values, upsert, aggregate query for the daily cap |
 | GUI | JavaFX: `TabPane`, `TableView`, `ComboBox`, `Canvas` (custom-drawn map), dialogs |
 | Collections & generics | `HashMap` adjacency list, `PriorityQueue` in Dijkstra, `LinkedHashSet` for zones |
-| Encapsulation | private fields + getters; `Card` balance changes only via `deduct()` / `topUp()` |
+| Encapsulation | private fields + getters (the fare table is `protected` for subclasses); `Card` balance changes only via `deduct()` / `topUp()` |
 | Multithreading | `MainApp` loads data on a background `Task`; `PlannerView` runs route searches on a daemon `ExecutorService` thread; `DatabaseManager` methods are `synchronized` |
 | Enums, records, factory | `CardType`, `RouteMode` (enum with fields), `Line`/`TripRecord` records, `CardFactory` |
 | Unit tests | `src/test/java`: JUnit 5 for routing, aliases, exceptions, fares, daily cap |
@@ -70,6 +70,10 @@ the algorithm can count and minimise line changes, which plain station nodes can
 
 Fare = row for the card type in `fares.csv`, picked by number of distinct zones on the path
 (1 zone / 2 zones / 3+ zones).
+
+## Design diagrams
+
+UML use case, class, flowchart, architecture and ER diagrams are in `docs/uml/`.
 
 ## Package structure
 
@@ -95,7 +99,8 @@ resources/data/   stations.csv, lines.csv, connections.csv, fares.csv
 | Red Line runs as **two services** (Centrepoint–Expo 2020, Centrepoint–Life Pharmacy) splitting at National Paints | Verified (since Apr 2024) | Wikipedia / RTA |
 | Interchanges: Union, BurJuman (Red–Green); Centrepoint (metro–bus 320) | Verified | RTA |
 | Station fare zones (metro) | From RTA zone list published by Gulf News, cross-checked with Dubai Online | |
-| Fares: Silver 3 / 5 / 7.50, Gold 6 / 10 / 15, Blue 3 / 5 / 7.50 (student 50 % off), Silver daily cap AED 14 | Verified 2026 | RTA, Gulf News |
+| Fares: Silver 3 / 5 / 7.50, Gold 6 / 10 / 15, Blue 3 / 5 / 7.50 (student 50 % off) | Verified 2026 | RTA, Gulf News |
+| Daily cap AED 14 (Silver and Blue) | Modelled from Dubizzle (2026); RTA does not publish a cap | Dubizzle |
 | Travel times | **Estimated**: distance-based, scaled so Red Line end-to-end = 74 min and Green = 46 min (RTA figures) | RTA |
 | Change time | 8 min (walk + average wait), assumption | |
 | **Bus 320** (Centrepoint → Dubai Silicon Oasis → Dubai Academic City) | Real RTA route; stop list simplified to 3 stops, ~50 min | Gulf News, Bayut |

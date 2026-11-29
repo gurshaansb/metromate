@@ -33,9 +33,6 @@ public abstract class Station implements Comparable<Station> {
     /** Short label of the station kind, e.g. "Metro" or "Bus". */
     public abstract String getTypeLabel();
 
-    /** Rough time (minutes) to walk from entrance to platform/stop. */
-    public abstract int getAccessMinutes();
-
     /** True if the query matches the id, name or any alias (case-insensitive). */
     public boolean matches(String query) {
         String q = query.trim().toLowerCase();

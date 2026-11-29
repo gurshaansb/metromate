@@ -32,7 +32,7 @@ public class Journey implements Exportable {
     @Override
     public String toExportString() {
         StringBuilder sb = new StringBuilder();
-        sb.append("DUBAI ROUTE PLANNER - TRIP SUMMARY\n");
+        sb.append("METROMATE - TRIP SUMMARY\n");
         sb.append("Generated: ").append(plannedAt.format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm"))).append("\n");
         sb.append("From: ").append(route.getOrigin()).append("\n");
         sb.append("To:   ").append(route.getDestination()).append("\n");
